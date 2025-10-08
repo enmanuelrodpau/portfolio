@@ -3,7 +3,6 @@
 Production-ready project to demonstrate end-to-end EO ML workflow:
 - Data preparation from semantic masks to YOLO11 instance segmentation
 - Reproducible training with MLflow experiment tracking
-- CI with lint + tests + Docker build
 - ShinyApp inference service for deployment
 
 ## Quickstart
