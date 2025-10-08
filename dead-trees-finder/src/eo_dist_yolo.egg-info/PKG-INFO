@@ -1,0 +1,39 @@
+Metadata-Version: 2.4
+Name: eo-dist-yolo
+Version: 0.1.0
+Summary: Forest disturbance instance segmentation (YOLOv8) with reproducible pipelines, tracking, CI/CD, and deployment.
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: ultralytics>=8.2.0
+Requires-Dist: opencv-python-headless
+Requires-Dist: rasterio
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: PyYAML
+Requires-Dist: mlflow
+Requires-Dist: typer>=0.12.0
+Requires-Dist: rich
+Requires-Dist: scikit-image
+Requires-Dist: scikit-learn
+Requires-Dist: torch>=2.1.0
+Requires-Dist: tqdm
+Requires-Dist: fastapi
+Requires-Dist: uvicorn
+Requires-Dist: pydantic>=2.6.0
+
+# EO Clear-cut Instance Segmentation (YOLOv8)
+
+Production-ready project to demonstrate end‑to‑end EO ML workflow:
+- Data preparation from semantic masks to YOLOv8 instance segmentation
+- Reproducible training with MLflow experiment tracking
+- CI with lint + tests + Docker build
+- FastAPI inference service for deployment
+
+## Quickstart
+```bash
+make setup
+make prepare   # builds YOLO dataset + config.yaml
+make train     # trains + logs to MLflow + exports ONNX
+make api       # serve FastAPI at http://127.0.0.1:8000/docs
+```
+Customize `configs/default.yaml` and the CLI flags in `src/eo_clearcut/cli.py`.

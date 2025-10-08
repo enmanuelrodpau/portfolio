@@ -1,0 +1,53 @@
+project_name: deadtrees-yolo
+labels:
+  names: ["deadtrees"]
+  filter_class: true
+  class_index: 1
+images:
+    nomalize_images: true
+seed: 42
+imgsz: 500
+epochs: 100
+patience: 0
+batch: 128
+optimizer: AdamW
+lr0: 0.0001
+cos_lr: true
+confidence: 0.1
+iou: 0.7
+momentum: 0.9
+augment:
+    hsv_h: 0.0
+    hsv_s: 0.0
+    hsv_v: 0.0
+    translate: 0.0
+    scale: 0.0
+    flipud: 0.5
+    fliplr: 0.5
+    mosaic: 0.0
+    erasing: 0.0
+    degrees: 0.5
+paths:
+  metadata_path: /work/utr_s6enrodr/portfolio/yolo_proj/data/metadata.csv
+  raw_data_dir: /work/utr_s6enrodr/portfolio/yolo_proj/data/raw
+  yolo_data_dir: /work/utr_s6enrodr/portfolio/yolo_proj/data/deep4dist_yolo_p
+  yolo_yaml: /work/utr_s6enrodr/portfolio/yolo_proj/data/deep4dist_yolo_p/config.yaml
+  outputs_dir: /work/utr_s6enrodr/portfolio/yolo_proj/model
+model:
+  base_weights: yolo11n-seg.pt
+  trained_weights: best.pt
+eval:
+    conf_thres: 0.0
+    iou_thres: 0.95
+    max_det: 3
+    thres_mask: 0.1
+    min_area: 100.0
+    resolution: 0.20 
+tracking:
+  mlflow_uri: /work/utr_s6enrodr/portfolio/yolo_proj/model/mlruns
+  experiment: deadtrees-yolo
+  run_name: baseline
+deployment:
+  export_onnx: true
+  export_simplify: true
+  export_dynamic: false

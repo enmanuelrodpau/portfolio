@@ -1,0 +1,12 @@
+{
+    "https://api.shinyapps.io": {
+        "server_url": "https://api.shinyapps.io",
+        "filename": "/work/utr_s6enrodr/portfolio/yolo_proj/app",
+        "app_url": "https://enmrodpau.shinyapps.io/dead-trees-finder/",
+        "app_id": "15701120",
+        "app_guid": null,
+        "title": "dead-trees-finder",
+        "app_mode": "python-shiny",
+        "app_store_version": 1
+    }
+}

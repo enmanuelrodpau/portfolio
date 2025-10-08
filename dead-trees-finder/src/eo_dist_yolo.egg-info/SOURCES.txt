@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/eo_dist/__init__.py
+src/eo_dist/cli.py
+src/eo_dist/data_prep.py
+src/eo_dist/train.py
+src/eo_dist/utils.py
+src/eo_dist_yolo.egg-info/PKG-INFO
+src/eo_dist_yolo.egg-info/SOURCES.txt
+src/eo_dist_yolo.egg-info/dependency_links.txt
+src/eo_dist_yolo.egg-info/requires.txt
+src/eo_dist_yolo.egg-info/top_level.txt
+tests/test_instances.py
