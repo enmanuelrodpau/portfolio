@@ -13,4 +13,3 @@ make prepare   # builds YOLO dataset + config.yaml
 make train     # trains + logs to MLflow + exports ONNX
 ```
 Customize `configs/default.yaml` and the CLI flags in `src/eo_dist/cli.py`.
-# portfolio
